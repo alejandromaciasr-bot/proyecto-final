@@ -1,5 +1,5 @@
 Link trailer: https://youtu.be/WclRT_WigJI
-Link video explicativo: 
+Link video explicativo: https://youtu.be/ath90FMjdH4
 
 # 🦇 Batman: Operación Bronx
 
